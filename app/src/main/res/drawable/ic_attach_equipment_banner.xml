@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="150dp"
+    android:height="100dp"
+    android:viewportWidth="150"
+    android:viewportHeight="100">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,0h150v100h-150z" />
+
+    <!-- Mini Excavator Illustration -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M50,40 L110,40 L120,60 L40,60 Z" />
+    <path
+        android:fillColor="#42A5F5"
+        android:pathData="M70,20 L90,20 L90,40 L70,40 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M72,22 L88,22 L88,38 L72,38 Z" />
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M90,30 L105,25 L110,35 L95,40 Z" />
+    <path
+        android:fillColor="#616161"
+        android:pathData="M105,25 C100,20 105,15 110,15 C115,15 120,20 115,25 Z" />
+    <path
+        android:fillColor="#424242"
+        android:pathData="M60,60 A10,10 0 1,1 60,59.9 Z" />
+    <path
+        android:fillColor="#424242"
+        android:pathData="M100,60 A10,10 0 1,1 100,59.9 Z" />
+
+</vector>

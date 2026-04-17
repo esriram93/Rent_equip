@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+  <!-- Mixer Body -->
+  <path
+      android:fillColor="#757575" 
+      android:pathData="M10,70 L90,70 L95,85 L5,85 Z" />
+
+  <!-- Mixer Drum -->
+  <path
+      android:fillColor="#FFC107"
+      android:pathData="M25,30 A30,30 0 0,1 85,30 L75,65 L35,65 Z" />
+
+  <!-- Wheels -->
+  <path
+      android:fillColor="#424242"
+      android:pathData="M20,85 A10,10 0 1,1 20,84.9 Z" />
+  <path
+      android:fillColor="#424242"
+      android:pathData="M80,85 A10,10 0 1,1 80,84.9 Z" />
+
+</vector>
